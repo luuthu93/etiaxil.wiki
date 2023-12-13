@@ -1,0 +1,4 @@
+ Theo một nghiên cứu được thực hiện bởi Viện MyResearch do Riemann ủy nhiệm, 97% thanh thiếu niên cảm thấy tự ti, xấu hổ với bệnh lý Hyperhidrosis của mình.
+Sự đa dạng trong ngành công nghiệp Dược phẩm được cho ra đời (chất khử mùi, nước hoa,…) đều là
+bằng chứng cho việc người mắc bệnh vô cùng khó chịu và cảm thấy vô cùng bối rối khi phải tìm mọi biện pháp để ngăn mùi và điều trị.
+[https://etiaxil.com.vn/tang-tiet-mo-hoi-qua-nhieu-anh-huong-truc-tiep-den-chat-luong-song-va-gay-kho-khan-cho-nguoi-benh-mac-phai/](https://etiaxil.com.vn/tang-tiet-mo-hoi-qua-nhieu-anh-huong-truc-tiep-den-chat-luong-song-va-gay-kho-khan-cho-nguoi-benh-mac-phai/)
