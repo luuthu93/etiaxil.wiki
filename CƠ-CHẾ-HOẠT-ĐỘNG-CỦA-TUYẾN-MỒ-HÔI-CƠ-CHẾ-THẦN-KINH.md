@@ -1,0 +1,3 @@
+Hiện tượng đổ mồ hôi theo phản xạ được điều khiển bởi vùng dưới đồi (là một cấu trúc thuộc não trung gian, nằm quanh não thất ba và nằm chính giữa hệ thống viền (limbic))
+Trong trường hợp nhiệt độ cơ thể tăng nhanh thì sự gia tăng nhiệt độ của chất lỏng trong máu được phát hiện bởi vùng dưới đồi, giúp kích hoạt hệ thống giao cảm, chịu trách nhiệm kiểm soát một số lượng lớn các hoạt động trong vô thức của cơ thể, mồ hôi. Việc cân bằng điều hòa thân nhiệt đòi hỏi được diễn ra trong một thời gian nhất định.
+[https://etiaxil.com.vn/cac-co-che-hoat-dong-cua-mo-hoi/](https://etiaxil.com.vn/cac-co-che-hoat-dong-cua-mo-hoi/)
