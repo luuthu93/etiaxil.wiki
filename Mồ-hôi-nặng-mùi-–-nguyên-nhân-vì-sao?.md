@@ -1,0 +1,3 @@
+Đa số ai cũng mùi đặc trưng của cơ thể, với nhiều người, đó có thể là mùi mồ hôi hoặc mùi hôi chân, hôi nách… Và cơ thể nặng mùi chính là nỗi ám ảnh của bất kỳ ai. Đặc biệt là trong thời tiết nóng nực khiến mồ hôi tiết ra nhiều hơn.
+Theo các bác sĩ, mồ hôi nặng mùi phát sinh từ quá trình vi khuẩn phân hủy các chất trong dung dịch cơ thể. Khi mồ hôi được tiết ra nhiều. Đồng thời, dính trên da quá lâu sẽ tạo điều kiện có các loại vi khuẩn như staphylococcus hominis sinh sôi và phá vỡ các protein, gây ra mùi khó chịu.
+[https://etiaxil.com.vn/mo-hoi-nang-mui-nguyen-nhan-va-giai-phap/](https://etiaxil.com.vn/mo-hoi-nang-mui-nguyen-nhan-va-giai-phap/)
