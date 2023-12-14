@@ -1,0 +1,3 @@
+ Phân tích trên sản phẩm dành cho Da nhạy cảm của dòng Đặc trị Etiaxil (màu xanh lá) Sản phẩm Đặc trị Etiaxil là sản phẩm điều trị đầu tiên và duy nhất hiện nay được các bác sĩ Da liễu hàng đầu tại Pháp và Thế giới tin và khuyên dùng trong việc điều trị Hội chứng tăng tiết mồ hôi quá mức (Hyperdrosis) ở vùng da dưới cánh tay (nách)
+Sản phẩm chứa công thức độc quyền độc đáo có thể ngăn chặn và điều trị tuyến mồ hôi và mùi mồ hôi vùng da dưới cánh tay (nách) lên đến 72h.
+[https://etiaxil.com.vn/hieu-qua-cua-san-pham-dac-tri-etiaxil-trong-viec-dieu-tri-hoi-chung-tang-tiet-mo-hoi-qua-muc/](https://etiaxil.com.vn/hieu-qua-cua-san-pham-dac-tri-etiaxil-trong-viec-dieu-tri-hoi-chung-tang-tiet-mo-hoi-qua-muc/)
