@@ -1,0 +1,3 @@
+ Hoạt chất muối nhôm có nguy hiểm? Đó là câu hỏi được nhiều người Muối nhôm còn là thành phần duy nhất được FDA (Cục quản lý Thực phẩm và Dược phẩm Hoa Kỳ) công nhận là hoạt chất có tác dụng giảm tiết mồ hôi được phép dùng trong các sản phẩm khử mùi.
+Mặc dù thành phần hoạt chất muối, nhôm từng là chủ đề gây tranh cãi về khả năng ảnh hưởng đến sức khỏe con người, tuy nhiên vào tháng 11.2011 Cơ quan Quản lý Dược phẩm và Sản phẩm Y tế Pháp AFSSAPS (nay là ANSM) đã công bố thông báo báo cáo chứng minhMuối và Nhôm không có mối liên kết nào đến ung thư và bệnh Alzheimer.
+[https://etiaxil.com.vn/hoat-chat-muoi-nhom-co-nguy-hiem/](https://etiaxil.com.vn/hoat-chat-muoi-nhom-co-nguy-hiem/)
