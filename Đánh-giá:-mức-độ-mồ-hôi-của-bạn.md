@@ -1,0 +1,2 @@
+Đánh giá mức độ mồ hôi của bạn với bài kiểm tra trực tuyến của chúng tôi. Kết thúc bài kiểm tra bạn sẽ nhận được điểm. Điểm cao (> 60) có nghĩa là đổ mồ hôi ảnh hưởng lớn đến cuộc sống hàng ngày của bạn. Tùy thuộc vào điểm số của bạn, bạn sẽ có thể biết loại chăm sóc phù hợp với bạn nhất.
+[https://etiaxil.com.vn/danh-gia-muc-do-mo-hoi-cua-ban/](https://etiaxil.com.vn/danh-gia-muc-do-mo-hoi-cua-ban/)
