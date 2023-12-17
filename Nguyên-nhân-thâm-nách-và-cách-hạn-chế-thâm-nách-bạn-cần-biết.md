@@ -1,0 +1,3 @@
+Dùng lăn khử mùi: Do vùng nách tiết ra mồ hôi khó chịu nên chúng ta thường dùng lăn khử mùi để cải thiện tình trạng. Tuy nhiên, hầu hết các sản phẩm này đều chứa hóa chất mạnh, gây kích ứng da, kích thích tầng trung bì của da sản xuất melanin nhiều hơn, dẫn đến sự đổi màu.
+Không làm sạch da đúng cách:Tế bào chết trên da nếu không được thanh tẩy thường xuyên sẽ tích tụ lại thành một lớp dày trên bề mặt da, làm lỗ chân lông bị bịt kín, da sậm màu và kém mịn màng.
+[https://etiaxil.com.vn/nguyen-nhan-tham-nach-va-cach-han-che-tham-nach-ban-can-biet/](https://etiaxil.com.vn/nguyen-nhan-tham-nach-va-cach-han-che-tham-nach-ban-can-biet/)
