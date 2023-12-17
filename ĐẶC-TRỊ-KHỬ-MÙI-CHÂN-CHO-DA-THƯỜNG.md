@@ -1,0 +1,2 @@
+Etiaxil ĐẶC TRỊ KHỬ MÙI CHÂN ( MÀU ĐỎ ) dành cho da thường được khuyến cáo sử dụng dành cho đối tượng bị mắc Hội chứng tăng tiết mồ hôi quá mức (Hyperhidrosis) và có mùi hôi gây khó chịu.
+[https://etiaxil.com.vn/992-2/](https://etiaxil.com.vn/992-2/)
