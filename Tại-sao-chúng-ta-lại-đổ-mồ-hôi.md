@@ -1,0 +1,2 @@
+Tiết mồ hôi là một hiện tượng tự nhiên và cần thiết cho cơ thể. Hằng ngày, tuyến mồ hôi giúp cân bằng nhiệt độ cơ thể, loại bỏ các chất độc và cấp nước cho da.
+[https://etiaxil.com.vn/faq/](https://etiaxil.com.vn/faq/)
