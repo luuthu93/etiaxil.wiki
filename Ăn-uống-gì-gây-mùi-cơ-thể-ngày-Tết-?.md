@@ -1,0 +1,2 @@
+Đa số mọi người không nhận ra rằng thói quen ăn uống của bản thân có thể khiến cho cơ thể có mùi khó chịu. Có một số thực phẩm chứa hợp chất để ra một mùi riêng biệt cho cơ thể.
+[https://etiaxil.com.vn/an-uong-gi-gay-mui-co-the-ngay-tet/](https://etiaxil.com.vn/an-uong-gi-gay-mui-co-the-ngay-tet/)
