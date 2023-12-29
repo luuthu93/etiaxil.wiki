@@ -1,0 +1,3 @@
+Chanh: Bà chị em sáng nào cũng pha nước chanh để uống, vì các chất khử trùng tự nhiên và khả năng kháng khuẩn của chanh sẽ giúp loại bỏ mùi cơ thể  và giảm hẳn cả hơi thở hôi do vi khuẩn gây ra. Ngoài ra, tính axit của nước chanh còn làm giảm độ pH của da khiến cho vi khuẩn gây mùi khó có thể tồn tại.
+Rau mùi: Rau mùi là món ăn, là gia vị không thể thiếu của nhà em. Rau mùi vừa ngon lại còn thơm nữa, vì bản thân nó đã chứa một lượng chất diệp lục phong phú, có tác dụng kiềm hóa cơ thể, có nghĩa là sẽ giúp làm sạch máu và cải thiện mùi. Ngoài ra, các hiệu ứng kháng khuẩn của rau mùi sẽ chống lại các vi khuẩn gây mùi trong cơ thể cũng như hỗ trợ giải độc.
+[https://etiaxil.com.vn/an-gi-uong-gi-cho-co-the-thom-tho/](https://etiaxil.com.vn/an-gi-uong-gi-cho-co-the-thom-tho/)
